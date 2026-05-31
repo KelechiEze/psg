@@ -1,0 +1,6 @@
+{
+  "name": "PSG UCL 2026 Triumph",
+  "description": "Celebrating Paris Saint-Germain's historic 2026 UEFA Champions League triumph with strategic tactical models, match reviews, legendary player MVP statistics cards, and supporters zone portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
