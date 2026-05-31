@@ -15,14 +15,14 @@ export default function MarketingHero({ onOpenModal }: MarketingHeroProps) {
       id="marketing-hero"
       className="relative w-full min-h-[75vh] flex flex-col justify-end text-white py-16 sm:py-20 md:py-24"
     >
-      {/* Background Image structure */}
+      {/* Background Image - Much brighter now */}
       <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat bg-fixed pointer-events-none brightness-[0.42] contrast-[1.05]"
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat bg-fixed pointer-events-none brightness-[0.85] contrast-[1.02]"
         style={{ backgroundImage: `url(${imgBg})` }}
       />
 
-      {/* Aesthetic overlay shadow gradients */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-black/65 pointer-events-none" />
+      {/* Aesthetic overlay shadow gradients - Significantly lightened */}
+      <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-black/30 pointer-events-none" />
 
       {/* Main Container Grid - elevated z-index */}
       <div className="w-full max-w-7xl mx-auto px-6 sm:px-8 md:px-12 lg:px-16 relative z-10 flex flex-col justify-end space-y-8 md:space-y-12">
@@ -34,7 +34,7 @@ export default function MarketingHero({ onOpenModal }: MarketingHeroProps) {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="font-display font-medium text-4xl sm:text-5xl md:text-6xl text-white leading-[1.05] tracking-tight"
+            className="font-display font-medium text-4xl sm:text-5xl md:text-6xl text-white leading-[1.05] tracking-tight drop-shadow-md"
           >
             PSG Champions <br />
             of Europe 2026
@@ -44,7 +44,7 @@ export default function MarketingHero({ onOpenModal }: MarketingHeroProps) {
         {/* Info Capsule Badge and custom actions */}
         <div className="flex flex-row flex-wrap items-center gap-4 pt-2">
           
-          {/* Symmetrical Left Badge */}
+          {/* Symmetrical Left Badge - No changes needed, already light */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}

@@ -22,42 +22,6 @@ import GamingMarquee from './components/GamingMarquee';
 
 const PSG_PLAYERS: PlayerData[] = [
   {
-    name: "VITINHA",
-    number: 17,
-    position: "Midfielder",
-    image: "https://kelechieze.wordpress.com/wp-content/uploads/2026/05/vitinha-removebg-preview.png",
-    colorName: "PSG Royal Blue",
-    colorHex: "#0052B4",
-    id: "PSG-17382",
-    marketValue: "$90M",
-    credits: "Champions League Winner 2026",
-    styleReport: "Midfield controller with elite match tempo regulation.",
-    stats: [
-      { label: "Pass Acc.", value: "93.4%" },
-      { label: "Distance", value: "11.8 km" },
-      { label: "Recoveries", value: "8 balls" },
-      { label: "Rating", value: "8.9" }
-    ]
-  },
-  {
-    name: "J. NEVES",
-    number: 87,
-    position: "Midfielder",
-    image: "https://kelechieze.wordpress.com/wp-content/uploads/2026/05/neves-removebg-preview.png",
-    colorName: "Deep Navy",
-    colorHex: "#0D2E5C",
-    id: "PSG-87421",
-    marketValue: "$80M",
-    credits: "Champions League Winner 2026",
-    styleReport: "Tireless midfield anchor keeping play incredibly secure.",
-    stats: [
-      { label: "Tacklers Won", value: "6 / 6" },
-      { label: "Interceptions", value: "4" },
-      { label: "Duels Won", value: "9 / 11" },
-      { label: "Rating", value: "8.5" }
-    ]
-  },
-  {
     name: "DEMBÉLÉ",
     number: 10,
     position: "Forward",
@@ -76,21 +40,57 @@ const PSG_PLAYERS: PlayerData[] = [
     ]
   },
   {
-    name: "MARQUINHOS",
-    number: 5,
-    position: "Defender",
-    image: "https://kelechieze.wordpress.com/wp-content/uploads/2026/05/marquinhos-removebg-preview.png",
-    colorName: "Midnight Gold",
-    colorHex: "#8A6D3B",
-    id: "PSG-05211",
-    marketValue: "$65M",
+    name: "DÉSIRÉ DOUÉ",
+    number: 14, // Example number, please replace with the correct one if needed
+    position: "Midfielder",
+    image: "https://kelechieze.wordpress.com/wp-content/uploads/2026/05/douee-removebg-preview.png",
+    colorName: "Electric Blue", // Example color, adjust as desired
+    colorHex: "#1E90FF",       // Example hex, adjust as desired
+    id: "PSG-14233",           // Example ID, replace if needed
+    marketValue: "$45M",       // Example value, replace if needed
     credits: "Champions League Winner 2026",
-    styleReport: "Reliable captain with rock solid air dominance.",
+    styleReport: "Creative and dynamic attacking midfielder with exceptional dribbling.",
     stats: [
-      { label: "Blocks Made", value: "4" },
-      { label: "Clearances", value: "8" },
-      { label: "Passes Comp.", value: "54 / 56" },
-      { label: "Rating", value: "8.8" }
+      { label: "Pass Acc.", value: "88.2%" },
+      { label: "Key Passes", value: "4" },
+      { label: "Dribbles", value: "6 / 8" },
+      { label: "Rating", value: "8.4" }
+    ]
+  },
+  {
+    name: "K. KVARATSKHELIA",
+    number: 7, // Example number, please replace with the correct one if needed
+    position: "Forward",
+    image: "https://kelechieze.wordpress.com/wp-content/uploads/2026/05/31cc4c8c5c7f8166ce131589e99c9809-removebg-preview.png",
+    colorName: "Crimson Red", // Example color, adjust as desired
+    colorHex: "#DC143C",       // Example hex, adjust as desired
+    id: "PSG-07411",           // Example ID, replace if needed
+    marketValue: "$85M",       // Example value, replace if needed
+    credits: "Champions League Winner 2026",
+    styleReport: "Explosive winger with sublime technique and goal threat from wide areas.",
+    stats: [
+      { label: "Top Speed", value: "34.5 km/h" },
+      { label: "Goal Involv.", value: "12" },
+      { label: "Dribbles", value: "8 / 10" },
+      { label: "Rating", value: "9.0" }
+    ]
+  },
+  {
+    name: "VITINHA",
+    number: 17,
+    position: "Midfielder",
+    image: "https://kelechieze.wordpress.com/wp-content/uploads/2026/05/vitinha-removebg-preview.png",
+    colorName: "PSG Royal Blue",
+    colorHex: "#0052B4",
+    id: "PSG-17382",
+    marketValue: "$90M",
+    credits: "Champions League Winner 2026",
+    styleReport: "Midfield controller with elite match tempo regulation.",
+    stats: [
+      { label: "Pass Acc.", value: "93.4%" },
+      { label: "Distance", value: "11.8 km" },
+      { label: "Recoveries", value: "8 balls" },
+      { label: "Rating", value: "8.9" }
     ]
   },
   {
